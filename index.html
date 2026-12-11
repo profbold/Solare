@@ -244,8 +244,9 @@ button:hover{border-color:var(--cy)}button[aria-pressed=true]{border-color:var(-
 .tl .box{border-top:5px solid var(--cy)}
 .tl .yr{font-family:Sora,sans-serif;font-size:1.4em;color:var(--sun);font-weight:700}
 .tl .kep{border-top-color:var(--sun);background:#262f63}
-.kph{width:100%;aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(#2b3870,#18224a);display:grid;place-items:center;margin-bottom:.5em;font-family:Sora,sans-serif;font-size:2.4em;color:var(--sun)}
-.kph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.kph{width:100%;aspect-ratio:4/5;max-height:30vh;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(#2b3870,#18224a);display:grid;place-items:center;margin-bottom:.5em;font-family:Sora,sans-serif;font-size:2.2em;color:var(--sun)}
+.kph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.tl .box{padding:.8em}.tl p{font-size:.9em}
 @media (max-width:1000px){.tl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media (max-width:600px){.tl{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -253,10 +254,10 @@ button:hover{border-color:var(--cy)}button[aria-pressed=true]{border-color:var(-
 <p class="eyebrow">2 · Dai modelli antichi a Keplero</p>
 <h2>Chi ha cambiato la nostra idea del cielo</h2>
 <div class="tl">
-<div class="box"><div class="yr">150 d.C.</div><h3>Tolomeo</h3><p>Sistema geocentrico con epicicli. Resiste per quasi 1.400 anni.</p></div>
-<div class="box"><div class="yr">1543</div><h3>Copernico</h3><p>Propone il Sole al centro, ma con orbite perfettamente circolari.</p></div>
-<div class="box"><div class="yr">1570–1600</div><h3>Tycho Brahe</h3><p>Senza cannocchiale misura la posizione dei pianeti con una precisione mai vista.</p></div>
-<div class="box"><div class="yr">1610</div><h3>Galileo</h3><p>Col cannocchiale scopre 4 satelliti di Giove e le fasi di Venere: prove a favore di Copernico.</p></div>
+<div class="box"><div class="kph">CT<img src="img/tolomeo.jpg" alt="Tolomeo in un ritratto immaginario del Cinquecento" onerror="this.remove()"></div><div class="yr">150 d.C.</div><h3>Tolomeo</h3><p>Sistema geocentrico con epicicli. Resiste per quasi 1.400 anni.</p></div>
+<div class="box"><div class="kph">NC<img src="img/copernico.jpg" alt="Ritratto di Niccolò Copernico" onerror="this.remove()"></div><div class="yr">1543</div><h3>Copernico</h3><p>Propone il Sole al centro, ma con orbite perfettamente circolari.</p></div>
+<div class="box"><div class="kph">TB<img src="img/tycho.jpg" alt="Ritratto di Tycho Brahe" onerror="this.remove()"></div><div class="yr">1570–1600</div><h3>Tycho Brahe</h3><p>Senza cannocchiale misura la posizione dei pianeti con una precisione mai vista.</p></div>
+<div class="box"><div class="kph">GG<img src="img/galileo.jpg" alt="Ritratto di Galileo Galilei" onerror="this.remove()"></div><div class="yr">1610</div><h3>Galileo</h3><p>Col cannocchiale scopre 4 satelliti di Giove e le fasi di Venere: prove a favore di Copernico.</p></div>
 <div class="box kep"><div class="kph">JK<img src="img/keplero.jpg" alt="Ritratto del 1610 tradizionalmente attribuito a Keplero: uomo con barba, gorgiera bianca e compasso in mano" onerror="this.remove()"></div><div class="yr">1609 · 1619</div><h3>Keplero</h3><p>Con i dati di Tycho scopre le tre leggi del moto dei pianeti.</p></div>
 </div>
 <p class="more">Video: <a href="https://www.geopop.it/la-vita-di-giovanni-keplero-e-lorigine-delle-tre-leggi-sul-movimento-dei-pianeti/" target="_blank" rel="noopener">la vita di Keplero e l’origine delle sue leggi (Geopop)</a></p>
