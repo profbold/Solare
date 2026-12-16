@@ -598,18 +598,61 @@ td.k{color:var(--sun);font-weight:800}
 </div></section>
 
 <section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
-<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
-<h2>Come sappiamo che il Big Bang c’è stato? Tre prove</h2>
+<p class="eyebrow">7 · Le prove del Big Bang · 1 di 3</p>
+<h2>Prova 1: le galassie si allontanano</h2>
 <div class="two">
 <div>
-<p><b>1. Le galassie si allontanano.</b> Nel 1929 Edwin Hubble scoprì che la luce delle galassie lontane è «spostata verso il rosso» (<i>redshift</i>): le righe del loro spettro scivolano verso il rosso perché si stanno allontanando. Più sono lontane, più è forte lo spostamento. Muovi il cursore!</p>
-<p><b>2. La radiazione cosmica di fondo.</b> Nel 1964 Penzias e Wilson captarono per caso un debole «rumore» che arriva da tutto il cielo: è la luce più antica che esista, partita quando l’Universo aveva 380.000 anni. Oggi è freddissima: circa −270 °C.</p>
-<p><b>3. Idrogeno ed elio.</b> Il Big Bang prevede che nei primi minuti si siano formati circa ¾ di idrogeno e ¼ di elio. È proprio quello che misuriamo nelle stelle più antiche.</p>
+<p>Ogni elemento chimico assorbe la luce solo in certi colori precisi: nello spettro compaiono <b>righe scure</b>, come un’<b>impronta digitale</b>. L’idrogeno ha sempre le sue righe negli stessi punti.</p>
+<p>Nel 1929 Edwin Hubble notò che nelle galassie lontane le righe c’erano, con la stessa disposizione, ma <b>scivolate verso il rosso</b> (<i>redshift</i>).</p>
+<p>Pensa alla sirena di un’ambulanza: quando si allontana il suono diventa più grave, perché le onde arrivano «stirate». Con la luce succede lo stesso: onde stirate = più rosse. In realtà è <b>lo spazio stesso che si dilata</b> e allunga la luce durante il viaggio.</p>
+<p class="box" style="margin-top:.4em"><b>Il punto decisivo:</b> più una galassia è lontana, più si allontana in fretta. Riavvolgendo il film, tutto era più vicino… fino a un unico punto: il Big Bang.</p>
 </div>
 <div>
 <div class="fig" style="min-height:220px;height:30vh"><canvas id="cRed" aria-label="Spettro con righe che si spostano verso il rosso"></canvas></div>
 <label for="zR">Velocità di allontanamento: <span class="rd" id="zV"></span></label>
 <input type="range" id="zR" min="0" max="100" value="0">
+<p class="soft" style="font-size:.9em">Muovi il cursore: le righe della galassia scivolano verso il rosso.</p>
+</div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
+<p class="eyebrow">7 · Le prove del Big Bang · 2 di 3</p>
+<h2>Prova 2: la luce più antica dell’Universo</h2>
+<div class="two">
+<div>
+<p>All’inizio l’Universo era una «zuppa» caldissima di particelle cariche, come l’interno del Sole. La luce non poteva viaggiare: rimbalzava di continuo, come in una <b>nebbia fittissima</b>.</p>
+<p>Dopo circa <b>380.000 anni</b> la temperatura scese a circa 3.000 °C: gli elettroni si legarono ai nuclei formando gli <b>atomi</b>, la nebbia si diradò e la luce partì libera in ogni direzione.</p>
+<p>Quella luce viaggia ancora. L’espansione l’ha stirata così tanto che oggi è fatta di <b>microonde</b> freddissime, circa −270 °C, e arriva quasi uguale da tutto il cielo: è la <b>radiazione cosmica di fondo</b>.</p>
+<div class="row"><button id="fogBtn" aria-pressed="false">Fai passare 380.000 anni</button></div>
+</div>
+<div>
+<div class="fig" style="min-height:280px;height:42vh"><canvas id="cFog" aria-label="Luce intrappolata tra particelle cariche, poi libera quando si formano gli atomi"></canvas></div>
+<p class="soft" style="font-size:.88em;margin-top:.5em">Era stata <b>prevista negli anni ’40</b>. Penzias e Wilson la trovarono per caso nel 1964: la loro antenna captava un fruscio che non riuscivano a eliminare; pensarono perfino che fosse colpa degli escrementi dei piccioni nell’antenna! Lo stato stazionario non sapeva spiegarla, e cadde.</p>
+</div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div>
+<style>
+.hhe{display:flex;flex-direction:column;gap:18px}
+.hhe .bar{display:flex;height:70px;border-radius:16px;overflow:hidden;font-weight:800;font-size:1.1em}
+.hhe .bar span{display:grid;place-items:center;transition:width .6s;white-space:nowrap;overflow:hidden}
+.hhe .h{background:#5fd3e6;color:#06202a}.hhe .he{background:#ffb43a;color:#2a1600}
+</style>
+<div class="in">
+<p class="eyebrow">7 · Le prove del Big Bang · 3 di 3</p>
+<h2>Prova 3: la ricetta dei primi minuti</h2>
+<div class="two">
+<div>
+<p>Nei primi minuti tutto l’Universo era caldo e denso come il centro di una stella: era una <b>gigantesca fornace nucleare</b>. Protoni e neutroni si unirono e formarono nuclei di <b>elio</b>.</p>
+<p>Ma dopo pochi minuti l’Universo si era già raffreddato troppo: la fusione si fermò prima di produrre elementi più pesanti.</p>
+<p>I calcoli del Big Bang prevedono una ricetta precisa: circa <b>¾ di idrogeno e ¼ di elio, in massa</b>. Le stelle, da sole, non avrebbero mai potuto produrre così tanto elio. E nelle stelle più antiche e nelle nubi di gas «incontaminate» troviamo proprio queste proporzioni.</p>
+</div>
+<div class="box hhe">
+<div class="seg" id="hheSeg" style="margin:0"><button data-h="0" aria-pressed="true">In massa (peso)</button><button data-h="1">Contando gli atomi</button></div>
+<div class="bar" aria-live="polite"><span class="h" id="hBar" style="width:75%">Idrogeno 75%</span><span class="he" id="heBar" style="width:25%">Elio 25%</span></div>
+<p id="hheTxt" style="margin:0"></p>
 </div>
 </div>
 </div></section>
@@ -1027,8 +1070,8 @@ $('#cExp').addEventListener('click',e=>{const r=e.target.getBoundingClientRect()
 const TL=[
 ['Istante zero','Il Big Bang','Tutto ciò che esiste è concentrato in uno stato piccolissimo, densissimo e caldissimo. Inizia l’espansione. Che cosa ci fosse «prima» è una domanda ancora aperta.','radial-gradient(circle,#fff 0%,#fff3c0 12%,#ff9a1f 30%,#5a1060 60%,#000 80%)'],
 ['Una frazione di secondo','L’inflazione','In meno di un miliardesimo di miliardesimo di secondo l’Universo si gonfia enormemente. È un’ipotesi accettata dalla maggior parte dei cosmologi.','radial-gradient(circle,#ffd0f0 0%,#a040c0 35%,#200030 70%,#000 90%)'],
-['3 minuti','Nascono i primi nuclei','Si formano i nuclei di idrogeno ed elio: circa ¾ di idrogeno e ¼ di elio.','radial-gradient(circle,#ffe7a0 0%,#ff7a2a 40%,#401000 80%)'],
-['380.000 anni','La prima luce libera','Si formano gli atomi e la luce può viaggiare libera: è la radiazione cosmica di fondo che osserviamo ancora oggi.','repeating-radial-gradient(circle at 30% 40%,#ff9a50 0 6%,#5a8cff 6% 13%,#ffd27a 13% 18%,#3a5ad0 18% 26%)'],
+['3 minuti','Nascono i primi nuclei','L’Universo è una fornace nucleare: si formano i nuclei di idrogeno ed elio, circa ¾ di idrogeno e ¼ di elio in massa.','radial-gradient(circle,#ffe7a0 0%,#ff7a2a 40%,#401000 80%)'],
+['380.000 anni','La prima luce libera','Gli elettroni si legano ai nuclei e nascono gli atomi: la «nebbia» si dirada e la luce viaggia libera. È la radiazione cosmica di fondo che captiamo ancora oggi.','repeating-radial-gradient(circle at 30% 40%,#ff9a50 0 6%,#5a8cff 6% 13%,#ffd27a 13% 18%,#3a5ad0 18% 26%)'],
 ['circa 200 milioni di anni','Le prime stelle','Il gas si addensa per gravità e si accendono le prime stelle, enormi e blu. Finisce l’«età oscura».',''],
 ['circa 1 miliardo di anni','Le galassie','Le stelle si raccolgono in galassie, che a loro volta formano ammassi.','img/udf.jpg'],
 ['9,2 miliardi di anni','Nasce il Sistema solare','4,6 miliardi di anni fa, da una nube di gas e polveri, nascono il Sole e i pianeti.','img/sole.jpg'],
@@ -1054,6 +1097,28 @@ lab(x,'viola',pad,H-6,'#b8c1e6',12);lab(x,'rosso',W-pad,H-6,'#b8c1e6',12,'right'
 const setZ=v=>{zv=v/100*.12;$('#zV').textContent=Math.round(zv*300000).toLocaleString('it-IT')+' km/s';const o=anims['#cRed'];o.draw(o,0,true)};
 $('#zR').oninput=e=>setZ(+e.target.value);setZ(0);
 
+
+/* Nebbia primordiale */
+let fogClear=false,fogT=0;
+const FP=[...Array(46)].map((_,i)=>({x:Math.random(),y:Math.random(),c:i%2}));
+const PH=[...Array(22)].map(()=>({x:Math.random(),y:Math.random(),a:Math.random()*6.28}));
+$('#fogBtn').onclick=e=>{fogClear=!fogClear;e.target.setAttribute('aria-pressed',fogClear);e.target.textContent=fogClear?'Torna all’inizio':'Fai passare 380.000 anni'};
+mk('#cFog',(o,t)=>{const {x,W,H}=o;x.clearRect(0,0,W,H);fogT+=((fogClear?1:0)-fogT)*.05;
+x.fillStyle=`rgba(255,${150+60*fogT|0},${60+20*fogT|0},${.28*(1-fogT)})`;x.fillRect(0,0,W,H);
+for(let i=0;i<FP.length;i+=2){const p=FP[i],q=FP[i+1],px=p.x*W,py=p.y*H;
+const ex=px+(q.x*W-px)*(1-fogT)+Math.cos(t*3+i)*12*fogT,ey=py+(q.y*H-py)*(1-fogT)+Math.sin(t*3+i)*12*fogT;
+if(fogT>.5){x.strokeStyle='#ffffff22';x.beginPath();x.arc(px,py,12,0,7);x.stroke()}
+dot(x,px,py,6,'#ff6b6b');dot(x,ex,ey,3.5,'#7fb0ff')}
+PH.forEach(p=>{if(!fogClear&&Math.random()<.12)p.a=Math.random()*6.28;const v=fogClear?.006:.004;p.x+=Math.cos(p.a)*v;p.y+=Math.sin(p.a)*v;
+if(fogClear){p.x=(p.x+1)%1;p.y=(p.y+1)%1}else{if(p.x<0||p.x>1)p.a=Math.PI-p.a;if(p.y<0||p.y>1)p.a=-p.a;p.x=Math.min(1,Math.max(0,p.x));p.y=Math.min(1,Math.max(0,p.y))}
+const X=p.x*W,Y=p.y*H;x.strokeStyle='#ffe27a';x.lineWidth=2;x.beginPath();x.moveTo(X,Y);x.lineTo(X-Math.cos(p.a)*14,Y-Math.sin(p.a)*14);x.stroke();x.lineWidth=1;dot(x,X,Y,3,'#fff3b0',8)});
+lab(x,fogClear?'Atomi formati: la luce viaggia libera':'Particelle cariche: la luce rimbalza e resta intrappolata',14,22,'#eef1ff',14);
+lab(x,'● protoni   ● elettroni   — luce',14,H-14,'#b8c1e6',13)});
+/* Idrogeno ed elio */
+const HHE=[[75,25,'Su 100 kg di materia «antica», circa 75 kg sono idrogeno e 25 kg elio.'],[92,8,'Contando gli atomi l’idrogeno vince ancora di più: un atomo di elio pesa quanto 4 atomi di idrogeno, quindi gli atomi di elio sono pochi ma «pesanti».']];
+const setHHE=i=>{$$('#hheSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.h==i));const [h,he,t]=HHE[i];
+$('#hBar').style.width=h+'%';$('#hBar').textContent='Idrogeno '+h+'%';$('#heBar').style.width=he+'%';$('#heBar').textContent=(he<12?'':'Elio ')+he+'%';$('#hheTxt').textContent=t};
+$('#hheSeg').onclick=e=>{const b=e.target.closest('button');if(b)setHHE(+b.dataset.h)};setHHE(0);
 /* Destino dell'Universo */
 let endF=0;
 const END=[['Big Freeze (grande gelo)','L’espansione continua per sempre e accelera. Le galassie si allontanano sempre di più, le stelle si spengono una dopo l’altra: alla fine un Universo freddo e buio. Con le misure attuali è lo scenario più probabile.'],
@@ -1098,7 +1163,7 @@ $('#thPanel').innerHTML=`<p style="margin:0 0 .4em"><span class="stat ${t[1]}">$
 $('#thTabs').onclick=e=>{const b=e.target.closest('button');if(b)setTH(+b.dataset.i)};setTH(1);
 
 /* Loop: anima solo la slide visibile */
-const ANIM=['#cGeo','#cArea','#cRace','#cComet','#cOrion','#cExp'];
+const ANIM=['#cGeo','#cArea','#cRace','#cComet','#cOrion','#cExp','#cFog'];
 let last=performance.now(),T0=0;
 const loop=n=>{const dt=Math.min(.1,(n-last)/1000);last=n;T0+=dt;
 const sl=slides[Math.round(deck.scrollLeft/deck.clientWidth)];
