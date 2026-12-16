@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sistema solare e leggi di Keplero</title>
-<meta name="claude:search" content="Presentazione interattiva per la terza media sul Sistema solare e sulle tre leggi di Keplero, da proiettare alla LIM. Si sfogliano le slide e si usano mappe dei pianeti cliccabili, simulazioni di orbite ellittiche, aree uguali e periodi, quiz a scelta multipla, vero o falso e una sfida finale a squadre. Tema scuro spaziale con pianeti illustrati e link a video di approfondimento.">
+<title>Sistema solare, stelle e Universo</title>
+<meta name="claude:search" content="Presentazione interattiva per la terza media sul Sistema solare, le leggi di Keplero, stelle, galassie e l’evoluzione dell’Universo (Big Bang, Big Crunch e teorie alternative), da proiettare alla LIM. Si sfogliano le slide e si usano mappe dei pianeti cliccabili, simulazioni di orbite ellittiche, aree uguali e periodi, quiz a scelta multipla, vero o falso e una sfida finale a squadre. Tema scuro spaziale con pianeti illustrati e link a video di approfondimento.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Nunito:wght@400;600;800&display=swap">
 <style>
@@ -73,8 +73,8 @@ button:hover{border-color:var(--cy)}button[aria-pressed=true]{border-color:var(-
 <div class="in"><div class="cover">
 <div>
 <p class="eyebrow">Scienze · classe terza</p>
-<h1>Il Sistema solare e le leggi di Keplero</h1>
-<p class="lead">Un viaggio dal Sole a Nettuno, e la scoperta delle tre regole che governano il moto di tutti i pianeti.</p>
+<h1>Il Sistema solare, le stelle e l’Universo</h1>
+<p class="lead">Un viaggio dal Sole a Nettuno, dalle leggi di Keplero alle stelle e alle galassie, fino all’origine e al destino dell’Universo.</p>
 <p class="soft">Usa le frecce ← → della tastiera o i pulsanti in basso. Gli strumenti nelle slide si toccano e si muovono.</p>
 <p class="pill">Prof. Boldrini</p>
 </div>
@@ -389,6 +389,290 @@ td.k{color:var(--sun);font-weight:800}
 <div class="quiz" data-quiz="q3"></div>
 </div></section>
 
+<style>
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;flex:1;align-content:center}
+.cards4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;flex:1;align-content:center}
+.pc{background:var(--card);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.pc .im{position:relative;aspect-ratio:16/10;background:#000;overflow:hidden}
+.pc .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc .im.ct img{object-fit:contain}
+.pc .tx{padding:.7em .9em .9em}
+.pc .tx p{font-size:.9em;margin:0 0 .4em}
+.pc h3{margin:0 0 .3em}
+.cr{font-size:12px;color:var(--soft);margin-top:auto;padding-top:.3em}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:.4em 0 .8em}
+.big{font-family:Sora,sans-serif;font-size:2.2em;color:var(--sun);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat{display:inline-block;padding:.15em .7em;border-radius:99px;font-weight:800;font-size:.85em;white-space:nowrap}
+.st-ok{background:#58d68d26;color:#8ff0b5;border:1px solid #58d68d}
+.st-mid{background:#ffb43a26;color:#ffd28a;border:1px solid #ffb43a}
+.st-ko{background:#ff6b6b26;color:#ffb0b0;border:1px solid #ff6b6b}
+.st-ph{background:#b48cff26;color:#d9c4ff;border:1px solid #b48cff}
+@media (max-width:1000px){.cards3,.cards4{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:600px){.cards3,.cards4{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<!-- ===== SEZIONE 4: ALTRI CORPI ===== -->
+<section class="slide" data-sec="4 · Altri corpi del Sistema solare"><div class="stars"></div><div class="in">
+<p class="eyebrow">4 · Altri corpi del Sistema solare</p>
+<h2>Non solo pianeti: pianeti nani, asteroidi e comete</h2>
+<div class="cards3">
+<div class="pc"><div class="im"><img src="img/plutone.jpg" alt="Plutone fotografato dalla sonda New Horizons" onerror="this.remove()"></div><div class="tx"><h3>Pianeti nani</h3><p>Girano attorno al Sole e sono quasi sferici, ma <b>non hanno «ripulito» la loro orbita</b> da altri corpi. Per questo, dal 2006, Plutone non è più un pianeta.</p><p class="soft">Esempi: Plutone, Cerere, Eris.</p><p class="cr">Plutone · NASA New Horizons</p></div></div>
+<div class="pc"><div class="im ct"><img src="img/vesta.jpg" alt="L’asteroide Vesta fotografato dalla sonda Dawn" onerror="this.remove()"></div><div class="tx"><h3>Asteroidi</h3><p>Corpi rocciosi o metallici, di forma irregolare, da pochi metri a centinaia di km. La maggior parte sta nella <b>fascia principale</b>, tra Marte e Giove.</p><p class="soft">Vesta, nella foto, misura circa 525 km.</p><p class="cr">Vesta · NASA Dawn</p></div></div>
+<div class="pc"><div class="im"><img src="img/cometa.jpg" alt="La cometa Hale-Bopp con le sue due code" onerror="this.remove()"></div><div class="tx"><h3>Comete</h3><p>«Palle di neve sporca»: ghiaccio, roccia e polvere. Vicino al Sole il ghiaccio evapora e forma la <b>chioma</b> e la <b>coda</b>, che punta sempre dalla parte opposta al Sole.</p><p class="soft">Vengono dalla fascia di Kuiper e dalla lontanissima nube di Oort.</p><p class="cr">Cometa Hale-Bopp, 1997 · Wikimedia Commons</p></div></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="4 · Altri corpi del Sistema solare"><div class="stars"></div><div class="in">
+<p class="eyebrow">4 · Altri corpi del Sistema solare</p>
+<h2>Dove punta la coda di una cometa?</h2>
+<div class="two">
+<div>
+<p class="lead">La coda <b>non</b> resta dietro alla cometa come la scia di un aereo.</p>
+<p>Il <b>vento solare</b>, un flusso di particelle che parte dal Sole, la spinge sempre <b>lontano dal Sole</b>. Quando la cometa si allontana, la coda le sta davanti!</p>
+<p>Più la cometa si avvicina al Sole, più ghiaccio evapora e più la coda si allunga. Lontano dal Sole la coda sparisce.</p>
+<p class="soft">Nota anche l’orbita: un’ellisse molto schiacciata, con il Sole in un fuoco. Keplero vale anche per le comete!</p>
+</div>
+<div class="fig"><canvas id="cComet" aria-label="Cometa su un’orbita ellittica con la coda rivolta sempre lontano dal Sole"></canvas></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="4 · Altri corpi del Sistema solare"><div class="stars"></div><div class="in">
+<p class="eyebrow">4 · Altri corpi del Sistema solare</p>
+<h2>Meteoroide, meteora o meteorite?</h2>
+<div class="two">
+<div>
+<p>È lo stesso sasso: cambia nome a seconda di <b>dove si trova</b>. Tocca le tre fasi.</p>
+<div class="seg" id="metSeg"><button data-m="0" aria-pressed="true">1 · Nello spazio</button><button data-m="1">2 · In atmosfera</button><button data-m="2">3 · A terra</button></div>
+<div class="box" id="metBox" aria-live="polite"></div>
+<p class="soft" style="margin-top:.8em">Le «stelle cadenti» di San Lorenzo (10 agosto) sono le <b>Perseidi</b>: la Terra attraversa i detriti lasciati dalla cometa Swift-Tuttle.</p>
+</div>
+<figure class="ph" style="background:#000"><img src="img/meteora.jpg" alt="Una meteora che attraversa il cielo notturno sopra un bosco" onerror="this.remove()"><figcaption>Una meteora durante lo sciame delle Leonidi · Wikimedia Commons</figcaption></figure>
+</div>
+</div></section>
+
+<section class="slide" data-sec="4 · Verifica"><div class="stars"></div><div class="in">
+<p class="eyebrow">Verifica · sezione 4</p>
+<h2>Gioco: chi sono?</h2>
+<p class="soft">Leggi l’indizio e scegli la risposta giusta.</p>
+<div class="quiz" data-quiz="q4"></div>
+</div></section>
+
+<!-- ===== SEZIONE 5: OSSERVARE LE STELLE ===== -->
+<section class="slide" data-sec="5 · L’osservazione delle stelle"><div class="stars"></div><div class="in">
+<p class="eyebrow">5 · L’osservazione delle stelle</p>
+<h2>Le costellazioni: un’illusione di prospettiva</h2>
+<div class="two">
+<div>
+<p>Le <b>costellazioni</b> sono gruppi di stelle che, viste dalla Terra, sembrano vicine e formano figure. Oggi gli astronomi dividono il cielo in <b>88 costellazioni</b>.</p>
+<p>Ma le stelle di una costellazione <b>non sono vicine tra loro</b>: sono solo nella stessa direzione. Guarda Orione «di lato» e scopri le loro vere distanze.</p>
+<div class="row"><button id="oriBtn" aria-pressed="false">Guarda Orione di lato</button></div>
+<p class="soft" style="margin-top:.6em;font-size:.9em">Per orientarsi di notte: dal Grande Carro (Orsa Maggiore) si trova la Stella Polare, che indica il Nord.</p>
+</div>
+<div class="fig"><canvas id="cOrion" aria-label="La costellazione di Orione vista dalla Terra e vista di lato con le distanze delle stelle"></canvas></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="5 · L’osservazione delle stelle"><div class="stars"></div><div class="in">
+<p class="eyebrow">5 · L’osservazione delle stelle</p>
+<h2>L’anno luce: guardare lo spazio è guardare il passato</h2>
+<div class="two">
+<div>
+<p>Le distanze tra le stelle sono così grandi che i km non bastano. Si usa l’<b>anno luce</b>: la distanza che la luce percorre in un anno, circa <b>9.460 miliardi di km</b>.</p>
+<p>La luce viaggia a circa 300.000 km/s, ma impiega comunque tempo ad arrivare. Quando guardi un oggetto lontano, lo vedi <b>com’era quando la luce è partita</b>.</p>
+<div class="seg" id="lyBtns"></div>
+</div>
+<div class="box" style="text-align:center" aria-live="polite">
+<p class="soft" id="lyName" style="margin:0"></p>
+<p class="big" id="lyTime"></p>
+<p id="lyTxt" class="lead" style="margin:0"></p>
+</div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="5 · L’osservazione delle stelle"><div class="stars"></div><div class="in">
+<p class="eyebrow">5 · L’osservazione delle stelle</p>
+<h2>Gli strumenti per osservare il cielo</h2>
+<div class="cards3">
+<div class="pc"><div class="im ct"><img src="img/hubble.jpg" alt="Il telescopio spaziale Hubble in orbita" onerror="this.remove()"></div><div class="tx"><h3>Telescopi ottici</h3><p>Raccolgono la luce visibile con lenti (<b>rifrattori</b>) o specchi (<b>riflettori</b>). Più grande è l’obiettivo, più luce raccolgono. Hubble, dal 1990, osserva da fuori dell’atmosfera, senza disturbi.</p><p class="cr">Hubble · NASA</p></div></div>
+<div class="pc"><div class="im"><img src="img/vla.jpg" alt="Le antenne paraboliche del radiotelescopio Very Large Array" onerror="this.remove()"></div><div class="tx"><h3>Radiotelescopi</h3><p>Grandi antenne che captano le <b>onde radio</b> emesse da stelle, galassie e nubi di gas. Funzionano anche di giorno e con le nuvole, e possono lavorare insieme come un unico gigantesco telescopio.</p><p class="cr">Very Large Array, USA · Wikimedia Commons</p></div></div>
+<div class="pc"><div class="im ct"><img src="img/jwst.jpg" alt="Modello del telescopio spaziale James Webb con lo specchio dorato" onerror="this.remove()"></div><div class="tx"><h3>Telescopi a infrarossi</h3><p>Il <b>James Webb</b> (lanciato nel 2021) osserva la luce infrarossa, che attraversa le nubi di polvere e arriva dalle galassie più lontane e antiche.</p><p class="cr">James Webb · NASA</p></div></div>
+</div>
+<p class="more">Con lo <b>spettroscopio</b> la luce di una stella viene scomposta nei suoi colori: dalle righe dello spettro si capisce di che cosa è fatta, quanto è calda e se si sta allontanando.</p>
+</div></section>
+
+<section class="slide" data-sec="5 · Verifica"><div class="stars"></div><div class="in">
+<p class="eyebrow">Verifica · sezione 5</p>
+<h2>Quiz: osservare le stelle</h2>
+<div class="quiz" data-quiz="q5"></div>
+</div></section>
+
+<!-- ===== SEZIONE 6: STELLE E GALASSIE ===== -->
+<section class="slide" data-sec="6 · Le stelle e le galassie"><div class="stars"></div><div class="in">
+<p class="eyebrow">6 · Le stelle e le galassie</p>
+<h2>Il colore di una stella è un termometro</h2>
+<div class="two">
+<div>
+<p>Come un ferro rovente, una stella cambia colore con la temperatura: le più fredde sono <b>rosse</b>, poi arancioni e gialle, le più calde <b>bianche e blu</b>.</p>
+<label for="tR">Temperatura della superficie: <span class="rd" id="tVal"></span></label>
+<input type="range" id="tR" min="0" max="1000" value="400">
+<div class="seg" id="tEx"></div>
+<p id="tTxt" class="soft" aria-live="polite"></p>
+<p class="soft" style="font-size:.9em">Gli astronomi le ordinano in classi spettrali: <b>O B A F G K M</b>, dalle più calde alle più fredde. Il Sole è una stella di classe G.</p>
+</div>
+<div style="display:grid;place-items:center"><div id="tStar" style="width:min(100%,50vh);aspect-ratio:1;border-radius:50%"></div></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="6 · Le stelle e le galassie"><div class="stars"></div>
+<style>
+.life{display:flex;gap:10px;align-items:stretch;flex:1;margin-top:.6em}
+.life .stg{flex:1;background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;opacity:0;transform:translateY(12px);animation:rise .5s forwards}
+.life .stg .im{aspect-ratio:1;background:#000;position:relative;display:grid;place-items:center}
+.life .stg .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.life .stg .tx{padding:.5em .6em;font-size:.82em}
+.life .stg h3{font-size:1.15em;margin:0 0 .2em}
+.life .ar{align-self:center;color:var(--sun);font-size:1.4em}
+@keyframes rise{to{opacity:1;transform:none}}
+@media (max-width:900px){.life{flex-direction:column}.life .ar{transform:rotate(90deg)}.life .stg{flex-direction:row}.life .stg .im{width:110px;flex:none}}
+</style>
+<div class="in">
+<p class="eyebrow">6 · Le stelle e le galassie</p>
+<h2>La vita di una stella dipende dalla sua massa</h2>
+<div class="seg" id="lifeSeg"><button data-l="0" aria-pressed="true">Stella come il Sole</button><button data-l="1">Stella massiccia (oltre 8 volte il Sole)</button></div>
+<div class="life" id="lifeRow" aria-live="polite"></div>
+<p class="more">Il Sole ha circa 4,6 miliardi di anni: è a metà della sua vita. Tra circa 5 miliardi di anni diventerà una gigante rossa. Siamo fatti di «polvere di stelle»: gli atomi del nostro corpo, come il carbonio e il ferro, sono stati prodotti dentro stelle vissute prima del Sole.</p>
+</div></section>
+
+<section class="slide" data-sec="6 · Le stelle e le galassie"><div class="stars"></div><div class="in">
+<p class="eyebrow">6 · Le stelle e le galassie</p>
+<h2>Le galassie: città di stelle</h2>
+<div class="cards4">
+<div class="pc"><div class="im"><img src="img/andromeda.jpg" alt="La galassia di Andromeda, a spirale" onerror="this.remove()"></div><div class="tx"><h3>A spirale</h3><p>Un disco con bracci a spirale ricchi di stelle giovani. Andromeda, nella foto, è la galassia grande più vicina a noi.</p><p class="cr">Andromeda · Wikimedia Commons</p></div></div>
+<div class="pc"><div class="im" style="display:grid;place-items:center"><div style="width:62%;aspect-ratio:1.6;border-radius:50%;background:radial-gradient(ellipse at center,#fff6d8 0%,#ffd99a 18%,#c99a5a 45%,#6b4a2a 70%,transparent 100%)"></div></div><div class="tx"><h3>Ellittiche</h3><p>Forma ovale o sferica, senza bracci, piene di stelle vecchie e con poco gas: lì nascono poche stelle nuove.</p><p class="cr">Disegno</p></div></div>
+<div class="pc"><div class="im"><img src="img/lmc.jpg" alt="La Grande Nube di Magellano, galassia irregolare" onerror="this.remove()"></div><div class="tx"><h3>Irregolari</h3><p>Senza una forma precisa, spesso piccole. La Grande Nube di Magellano è una galassia satellite della nostra.</p><p class="cr">Grande Nube di Magellano · Wikimedia Commons</p></div></div>
+<div class="pc"><div class="im"><img src="img/udf.jpg" alt="Hubble Ultra Deep Field, migliaia di galassie lontane" onerror="this.remove()"></div><div class="tx"><h3>Quante sono?</h3><p>In questa foto di Hubble c’è un pezzetto di cielo più piccolo di un granello di sabbia a braccio teso, eppure contiene circa <b>10.000 galassie</b>.</p><p class="cr">Hubble Ultra Deep Field · NASA/ESA</p></div></div>
+</div>
+<div class="box" style="margin-top:12px"><b>La Via Lattea</b>, la nostra galassia, è una <b>spirale barrata</b> larga circa 100.000 anni luce, con centinaia di miliardi di stelle. Il Sole sta in un braccio periferico, a circa 26.000 anni luce dal centro, dove c’è un buco nero enorme: Sagittarius A*.</div>
+</div></section>
+
+<section class="slide" data-sec="6 · Verifica"><div class="stars"></div><div class="in">
+<p class="eyebrow">Gioco · sezione 6</p>
+<h2>Metti in ordine la vita del Sole</h2>
+<p class="soft">Tocca le fasi nell’ordine giusto, dalla nascita alla fine.</p>
+<div data-seq="sole"></div>
+</div></section>
+
+<section class="slide" data-sec="6 · Verifica"><div class="stars"></div><div class="in">
+<p class="eyebrow">Verifica · sezione 6</p>
+<h2>Quiz: stelle e galassie</h2>
+<div class="quiz" data-quiz="q6"></div>
+</div></section>
+
+<!-- ===== SEZIONE 7: EVOLUZIONE DELL'UNIVERSO ===== -->
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>Il Big Bang: l’Universo si espande</h2>
+<div class="two">
+<div>
+<p>Circa <b>13,8 miliardi di anni fa</b> l’Universo era piccolissimo, densissimo e caldissimo. Da allora <b>si espande</b> e si raffredda.</p>
+<p>Il Big Bang <b>non è stata un’esplosione nello spazio</b>: è lo spazio stesso che si dilata. Immagina un panettone che lievita: ogni uvetta si allontana da tutte le altre, e le più lontane si allontanano più in fretta.</p>
+<p><b>Tocca una galassia</b>: da qualunque galassia guardi, tutte le altre si allontanano. Non esiste un centro.</p>
+</div>
+<div class="fig"><canvas id="cExp" aria-label="Galassie che si allontanano tra loro mentre lo spazio si espande"></canvas></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div>
+<style>
+.tline{display:flex;gap:6px;flex-wrap:wrap;margin:.4em 0 .8em}
+.tline button{flex:1;min-width:110px;font-size:.85em;padding:.5em .4em}
+</style>
+<div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>La storia dell’Universo in otto tappe</h2>
+<div class="tline" id="tl"></div>
+<div class="two" style="align-items:start">
+<div class="box" aria-live="polite"><p class="big" id="tlT"></p><h3 id="tlH"></h3><p id="tlP" style="margin:0"></p></div>
+<figure class="ph" style="aspect-ratio:16/10;width:100%;max-height:46vh;background:#000"><div id="tlDraw" style="position:absolute;inset:0"></div><img id="tlImg" alt="" hidden><figcaption id="tlCap"></figcaption></figure>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>Come sappiamo che il Big Bang c’è stato? Tre prove</h2>
+<div class="two">
+<div>
+<p><b>1. Le galassie si allontanano.</b> Nel 1929 Edwin Hubble scoprì che la luce delle galassie lontane è «spostata verso il rosso» (<i>redshift</i>): le righe del loro spettro scivolano verso il rosso perché si stanno allontanando. Più sono lontane, più è forte lo spostamento. Muovi il cursore!</p>
+<p><b>2. La radiazione cosmica di fondo.</b> Nel 1964 Penzias e Wilson captarono per caso un debole «rumore» che arriva da tutto il cielo: è la luce più antica che esista, partita quando l’Universo aveva 380.000 anni. Oggi è freddissima: circa −270 °C.</p>
+<p><b>3. Idrogeno ed elio.</b> Il Big Bang prevede che nei primi minuti si siano formati circa ¾ di idrogeno e ¼ di elio. È proprio quello che misuriamo nelle stelle più antiche.</p>
+</div>
+<div>
+<div class="fig" style="min-height:220px;height:30vh"><canvas id="cRed" aria-label="Spettro con righe che si spostano verso il rosso"></canvas></div>
+<label for="zR">Velocità di allontanamento: <span class="rd" id="zV"></span></label>
+<input type="range" id="zR" min="0" max="100" value="0">
+</div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>Come finirà? Big Freeze, Big Crunch o Big Rip</h2>
+<div class="two">
+<div>
+<p>Il destino dell’Universo dipende da una sfida: la <b>gravità</b> frena l’espansione, l’<b>energia oscura</b> la accelera. Nessuno sa ancora che cosa sia l’energia oscura.</p>
+<div class="seg" id="endSeg"><button data-f="0" aria-pressed="true">Big Freeze</button><button data-f="1">Big Crunch</button><button data-f="2">Big Rip</button></div>
+<div class="box" id="endTxt" aria-live="polite"></div>
+<p class="soft" style="font-size:.88em;margin-top:.7em">Novità: nel 2025 le misure del progetto DESI, su milioni di galassie, hanno suggerito che l’energia oscura potrebbe <b>indebolirsi</b> col tempo. Se fosse confermato, il finale tornerebbe aperto. La partita non è chiusa!</p>
+</div>
+<div class="fig"><canvas id="cEnd" aria-label="Grafico delle dimensioni dell’Universo nel tempo nei tre scenari"></canvas></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div>
+<style>
+.th{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:20px;flex:1}
+.th .tabs{display:flex;flex-direction:column;gap:10px}
+.th .tabs button{text-align:left}
+.th .panel h3{color:var(--sun)}
+.th .panel .q{background:var(--bg2);border-radius:14px;padding:.6em .9em;margin-top:.6em}
+@media (max-width:820px){.th{grid-template-columns:minmax(0,1fr)}.th .tabs{flex-direction:row;flex-wrap:wrap}}
+</style>
+<div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>Le altre idee sull’origine dell’Universo</h2>
+<p class="soft" style="margin-bottom:.6em">Il Big Bang è la teoria accettata. Ma gli scienziati hanno proposto e discusso altre idee: alcune sono state scartate, altre sono ancora aperte, una è più filosofia che scienza. Per ognuna guarda il <b>bollino</b>.</p>
+<div class="th">
+<div class="tabs" id="thTabs"></div>
+<div class="box panel" id="thPanel" aria-live="polite"></div>
+</div>
+</div></section>
+
+<section class="slide" data-sec="7 · L’evoluzione dell’Universo"><div class="stars"></div><div class="in">
+<p class="eyebrow">7 · L’evoluzione dell’Universo</p>
+<h2>Scienza o non ancora scienza?</h2>
+<div class="two">
+<div>
+<p class="lead">Una teoria è <b>scientifica</b> se fa previsioni che si possono <b>controllare</b> con osservazioni ed esperimenti, e quindi potrebbe anche risultare sbagliata.</p>
+<p>Lo stato stazionario era scientifico: prevedeva un Universo senza radiazione di fondo, l’abbiamo trovata, e la teoria è caduta. Anche così la scienza va avanti.</p>
+<p>L’ipotesi della simulazione, per ora, non fa previsioni controllabili: per questo molti fisici la considerano una domanda filosofica.</p>
+</div>
+<div class="box">
+<h3>Discutiamone in classe</h3>
+<p>1. Perché una teoria che «spiega tutto» e non si può mai smentire non è davvero utile alla scienza?</p>
+<p>2. Che tipo di osservazione potrebbe convincerci che l’Universo è ciclico?</p>
+<p style="margin:0">3. È un male che la scienza non abbia ancora tutte le risposte?</p>
+</div>
+</div>
+<p class="more">Video: <a href="https://www.geopop.it/big-bang-la-spiegazione-semplice-dellorigine-dellunvierso/" target="_blank" rel="noopener">Big Bang, la spiegazione semplice (Geopop)</a> · <a href="https://www.eso.org/public/italy/videos/big-bang/" target="_blank" rel="noopener">il Big Bang in un’animazione (ESO)</a></p>
+</div></section>
+
+<section class="slide" data-sec="7 · Verifica"><div class="stars"></div><div class="in">
+<p class="eyebrow">Verifica · sezione 7</p>
+<h2>Quiz: l’evoluzione dell’Universo</h2>
+<div class="quiz" data-quiz="q7"></div>
+</div></section>
+
+
 <!-- 17 SFIDA A SQUADRE -->
 <section class="slide" data-sec="Sfida finale"><div class="stars"></div>
 <style>
@@ -427,6 +711,9 @@ td.k{color:var(--sun);font-weight:800}
 <a href="https://www.youtube.com/results?search_query=HUB+Scuola+il+sistema+solare" target="_blank" rel="noopener"><h3>Il Sistema solare</h3><span>HUB Scuola · ricerca su YouTube</span></a>
 <a href="https://www.eso.org/public/italy/videos/solar-system-orbits-HEU/" target="_blank" rel="noopener"><h3>Le orbite del Sistema solare</h3><span>ESO · animazione</span></a>
 <a href="https://eyes.nasa.gov/apps/solar-system/" target="_blank" rel="noopener"><h3>NASA Eyes on the Solar System</h3><span>NASA · simulatore 3D da esplorare</span></a>
+<a href="https://www.geopop.it/come-si-evolvono-le-stelle-la-spiegazione-del-loro-ciclo-di-vita-dalla-nascita-alla-morte/" target="_blank" rel="noopener"><h3>La vita delle stelle</h3><span>Geopop · in italiano</span></a>
+<a href="https://www.geopop.it/big-bang-la-spiegazione-semplice-dellorigine-dellunvierso/" target="_blank" rel="noopener"><h3>Il Big Bang spiegato semplice</h3><span>Geopop · anche le teorie alternative</span></a>
+<a href="https://www.eso.org/public/italy/videos/big-bang/" target="_blank" rel="noopener"><h3>Il Big Bang in animazione</h3><span>ESO · breve animazione</span></a>
 </div>
 </div></section>
 
@@ -500,6 +787,33 @@ q3:[
 {q:'Un pianeta a 4 UA dal Sole: quanto dura il suo anno?',o:['4 anni','8 anni','16 anni','64 anni'],k:1,w:'4³ = 64, e T² = 64, quindi T = 8 anni.'},
 {q:'Secondo la terza legge, un pianeta più lontano dal Sole…',o:['impiega meno tempo a fare un giro','impiega più tempo a fare un giro','impiega lo stesso tempo','si ferma'],k:1,w:'Più è lontano, più è lungo il suo anno: Nettuno impiega quasi 165 anni.'}]
 };
+Object.assign(Q,{
+q4:[
+{q:'«Sono quasi rotondo e giro attorno al Sole, ma non ho ripulito la mia orbita da altri corpi.»',o:['Asteroide','Cometa','Pianeta nano','Meteorite'],k:2,w:'Pianeta nano, come Plutone, Cerere ed Eris.'},
+{q:'«Ho una coda che punta sempre dalla parte opposta al Sole.»',o:['Meteora','Cometa','Asteroide','Pianeta nano'],k:1,w:'Cometa: il vento solare spinge la coda lontano dal Sole.'},
+{q:'«Sono un corpo roccioso di forma irregolare e vivo per lo più tra Marte e Giove.»',o:['Asteroide','Cometa','Meteora','Pianeta nano'],k:0,w:'Asteroide, nella fascia principale.'},
+{q:'«Brucio entrando nell’atmosfera e lascio una scia luminosa: mi chiamano stella cadente.»',o:['Meteorite','Meteoroide','Meteora','Cometa'],k:2,w:'Meteora: la scia luminosa nell’atmosfera.'},
+{q:'«Sono arrivato fino al suolo e puoi vedermi in un museo.»',o:['Meteora','Meteorite','Meteoroide','Asteroide'],k:1,w:'Meteorite: il frammento che raggiunge la superficie.'}],
+q5:[
+{q:'Che cos’è un anno luce?',o:['Un tempo: un anno','Una distanza: lo spazio percorso dalla luce in un anno','Una velocità','La durata dell’anno su un altro pianeta'],k:1,w:'È una distanza: circa 9.460 miliardi di km.'},
+{q:'Le stelle di una costellazione…',o:['sono tutte alla stessa distanza da noi','si trovano nella stessa direzione ma a distanze molto diverse','girano attorno alla stessa stella','sono legate dalla gravità'],k:1,w:'Sono solo allineate dal nostro punto di vista.'},
+{q:'Perché il telescopio Hubble è stato messo in orbita?',o:['Per essere più vicino alle stelle','Per osservare senza il disturbo dell’atmosfera','Perché a terra non c’è posto','Per fotografare la Terra'],k:1,w:'L’atmosfera sfoca e assorbe parte della luce: da fuori si vede meglio.'},
+{q:'Una stella è a 500 anni luce. La luce che vediamo stasera è partita…',o:['stasera','500 giorni fa','500 anni fa','5 milioni di anni fa'],k:2,w:'500 anni fa: la vediamo com’era nel Cinquecento.'},
+{q:'A che cosa serve lo spettroscopio?',o:['A ingrandire i pianeti','A scomporre la luce per capire di che cosa è fatta una stella','A misurare il peso delle stelle','A ricevere onde radio'],k:1,w:'Dalle righe dello spettro si ricavano composizione, temperatura e movimento.'}],
+q6:[
+{q:'Una stella blu, rispetto a una rossa, è…',o:['più fredda','più calda','più vicina','più vecchia'],k:1,w:'Il blu indica temperature più alte.'},
+{q:'Dove nascono le stelle?',o:['Nelle nebulose di gas e polveri','Nei buchi neri','Nella fascia degli asteroidi','Nelle comete'],k:0,w:'Nelle nebulose, nubi di gas e polveri che collassano per gravità.'},
+{q:'Come finirà il Sole?',o:['Come buco nero','Esplodendo in supernova','Come nana bianca, dopo la fase di gigante rossa','Non finirà mai'],k:2,w:'Il Sole non ha massa sufficiente per una supernova: diventerà una nana bianca.'},
+{q:'Che cosa resta dopo l’esplosione in supernova di una stella molto massiccia?',o:['Una nana bianca','Una stella di neutroni o un buco nero','Una cometa','Niente'],k:1,w:'Il nucleo collassa in una stella di neutroni o, se è molto massiccio, in un buco nero.'},
+{q:'La Via Lattea è una galassia…',o:['ellittica','irregolare','a spirale barrata','sferica'],k:2,w:'Spirale barrata, larga circa 100.000 anni luce.'}],
+q7:[
+{q:'Quanti anni ha l’Universo?',o:['Circa 4,6 miliardi','Circa 13,8 miliardi','Circa 6.000','È sempre esistito'],k:1,w:'Circa 13,8 miliardi di anni. 4,6 miliardi è l’età del Sistema solare.'},
+{q:'Il Big Bang è stato…',o:['l’esplosione di una bomba in un punto dello spazio','l’inizio dell’espansione dello spazio stesso','lo scontro tra due galassie','la nascita del Sole'],k:1,w:'Non un’esplosione nello spazio: è lo spazio stesso che si dilata.'},
+{q:'Quale scoperta del 1964 fece abbandonare la teoria dello stato stazionario?',o:['I buchi neri','La radiazione cosmica di fondo','Gli anelli di Saturno','La fascia di Kuiper'],k:1,w:'La radiazione cosmica di fondo, prevista dal Big Bang e non dallo stato stazionario.'},
+{q:'Il redshift della luce di una galassia indica che…',o:['si sta avvicinando','si sta allontanando','è molto calda','è molto piccola'],k:1,w:'Le righe si spostano verso il rosso quando la sorgente si allontana.'},
+{q:'Nel Big Crunch l’Universo…',o:['si espande per sempre','smette di espandersi e si richiude su sé stesso','viene strappato dall’energia oscura','resta sempre uguale'],k:1,w:'La gravità vincerebbe e l’Universo si contrarrebbe.'},
+{q:'L’ipotesi che viviamo in una simulazione è oggi considerata…',o:['una teoria dimostrata','una teoria scartata dagli esperimenti','un’idea filosofica che per ora non si può verificare','la base della cosmologia'],k:2,w:'Non fa ancora previsioni controllabili: per molti fisici è una domanda filosofica.'}]
+});
 $$('[data-quiz]').forEach(el=>{
 const qs=Q[el.dataset.quiz];let i=0,sc=0,done=false;
 const r=()=>{if(i>=qs.length){el.innerHTML=`<p class="qq">Risultato: ${sc} su ${qs.length}</p><p class="lead">${sc===qs.length?'Perfetto!':sc>=3?'Bene, ripassa le risposte sbagliate.':'Rivediamo insieme le slide di questa sezione.'}</p><div class="qbar"><button class="rs">Rifai il quiz</button></div>`;el.querySelector('.rs').onclick=()=>{i=0;sc=0;r()};return}
@@ -605,12 +919,190 @@ const X=cx+r*Math.cos(ang),Y=cy+r*Math.sin(ang);dot(x,X,Y,i>3?8:6,p.c);
 const laps=Math.floor(yrs/p.T);lab(x,p.n+(laps?` (${laps})`:''),X+10,Y-8,'#eef1ff',13)});
 $('#yrs').textContent=fmt(yrs,1)+' anni terrestri';});
 
+
+/* ========== NUOVE SEZIONI 4-7 ========== */
+
+
+
+
+/* gioco sequenza generico */
+const SEQ={sole:['Nebulosa di gas e polveri','Protostella','Stella di sequenza principale (oggi)','Gigante rossa','Nebulosa planetaria','Nana bianca']};
+$$('[data-seq]').forEach(el=>{const it=SEQ[el.dataset.seq];let nx=0,er=0;
+el.innerHTML=`<div class="track" style="min-height:90px"></div><div class="chips"></div><div class="row"><span class="lead msg" aria-live="polite"></span><button class="rs" style="margin-left:auto">Ricomincia</button></div>`;
+const tr=el.querySelector('.track'),ch=el.querySelector('.chips'),ms=el.querySelector('.msg');
+const init=()=>{nx=0;er=0;tr.innerHTML='';ms.textContent='';ch.innerHTML=it.map((t,i)=>[i,Math.random()]).sort((a,b)=>a[1]-b[1]).map(([i])=>`<button data-i="${i}">${it[i]}</button>`).join('')};
+ch.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+if(+b.dataset.i===nx){b.remove();tr.insertAdjacentHTML('beforeend',`<span class="placed">${nx+1}. ${it[nx]}</span>`);nx++;if(nx===it.length)ms.textContent=er?`Completato con ${er} ${er===1?'errore':'errori'}.`:'Perfetto, nessun errore!'}
+else{er++;b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');ms.textContent=`No, non è la fase ${nx+1}. Errori: ${er}`}};
+el.querySelector('.rs').onclick=init;init()});
+
+/* Cometa */
+mk('#cComet',(o,t)=>{const {x,W,H}=o;x.clearRect(0,0,W,H);const e=.85,b0=Math.sqrt(1-e*e);
+const a=Math.min(W*.46,H*.44/b0),b=a*b0,c=a*e,cx=W/2,cy=H/2,sx=cx+c,sy=cy;
+x.strokeStyle='#5fd3e655';x.setLineDash([5,7]);x.beginPath();x.ellipse(cx,cy,a,b,0,0,7);x.stroke();x.setLineDash([]);
+dot(x,sx,sy,16,'#ffb43a',30);lab(x,'Sole',sx,sy+36,'#ffb43a',15,'center');
+const E=kep(2*Math.PI*((t/9)%1),e),px=cx+a*Math.cos(E),py=cy-b*Math.sin(E);
+const dx=px-sx,dy=py-sy,r=Math.hypot(dx,dy),L=Math.min(a*.9,a*a*.06/Math.max(r,1)*4);
+if(L>4){const ux=dx/r,uy=dy/r,g=x.createLinearGradient(px,py,px+ux*L,py+uy*L);g.addColorStop(0,'#cfefffdd');g.addColorStop(1,'#cfefff00');
+x.strokeStyle=g;for(let k=-2;k<=2;k++){x.lineWidth=k?2:4;x.beginPath();x.moveTo(px,py);x.lineTo(px+ux*L-uy*k*L*.06,py+uy*L+ux*k*L*.06);x.stroke()}x.lineWidth=1}
+dot(x,px,py,5,'#ffffff',10);
+lab(x,r<a*.5?'Vicino al Sole: coda lunga':'Lontano dal Sole: coda corta',14,H-14,'#b8c1e6',14)});
+
+/* Meteoroide / meteora / meteorite */
+const MET=[['Meteoroide','Un frammento di roccia o metallo che viaggia nello spazio, spesso un pezzetto di asteroide o di cometa. Può essere piccolo come un granello di sabbia.'],
+['Meteora','Quando il meteoroide entra nell’atmosfera a decine di km al secondo, l’attrito lo scalda e lo fa brillare: è la «stella cadente». Quasi sempre brucia del tutto.'],
+['Meteorite','Se è abbastanza grande da non bruciare del tutto, cade al suolo: il frammento che troviamo sulla Terra si chiama meteorite.']];
+const setM=i=>{$$('#metSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m==i));$('#metBox').innerHTML=`<h3>${MET[i][0]}</h3><p style="margin:0">${MET[i][1]}</p>`};
+$('#metSeg').onclick=e=>{const b=e.target.closest('button');if(b)setM(+b.dataset.m)};setM(0);
+
+/* Orione */
+const ORI=[['Betelgeuse',5.92,7.4,550],['Bellatrix',5.42,6.35,250],['Meissa',5.59,9.93,1100],['Alnitak',5.68,-1.94,1200],['Alnilam',5.60,-1.20,2000],['Mintaka',5.53,-.30,1200],['Saiph',5.80,-9.67,650],['Rigel',5.24,-8.20,860]];
+const OL=[[2,0],[2,1],[0,3],[1,5],[3,4],[4,5],[3,6],[5,7]];
+let oriSide=false,oriK=0;
+$('#oriBtn').onclick=e=>{oriSide=!oriSide;e.target.setAttribute('aria-pressed',oriSide);e.target.textContent=oriSide?'Torna alla vista dalla Terra':'Guarda Orione di lato'};
+mk('#cOrion',(o,t,still)=>{const {x,W,H}=o;x.clearRect(0,0,W,H);
+oriK+=((oriSide?1:0)-oriK)*(still?1:.06);const k=oriK*oriK*(3-2*oriK);
+const fx=s=>W/2-(s[1]-5.58)*W*1.05,fy=s=>H/2-s[2]*H*.042,sxp=s=>W*.1+s[3]/2100*W*.85;
+const P=ORI.map(s=>[fx(s)*(1-k)+sxp(s)*k,fy(s)]);
+x.strokeStyle='#5fd3e6';x.globalAlpha=1-k*.75;OL.forEach(([i,j])=>{x.beginPath();x.moveTo(P[i][0],P[i][1]);x.lineTo(P[j][0],P[j][1]);x.stroke()});x.globalAlpha=1;
+if(k>.02){x.globalAlpha=k;dot(x,W*.05,H/2,9,'#3f8fe0');lab(x,'Terra',W*.05,H/2+26,'#b8c1e6',14,'center');
+x.strokeStyle='#ffffff33';x.beginPath();x.moveTo(W*.1,H-30);x.lineTo(W*.95,H-30);x.stroke();
+[0,500,1000,1500,2000].forEach(v=>{const X=W*.1+v/2100*W*.85;lab(x,v+' a.l.',X,H-12,'#b8c1e6',12,'center')});x.globalAlpha=1}
+ORI.forEach((s,i)=>{const col=i===0?'#ff9a6a':'#cfe3ff';dot(x,P[i][0],P[i][1],i===0||i===7?7:5,col,12);
+lab(x,s[0]+(k>.5?` · ${s[3]} a.l.`:''),P[i][0]+10,P[i][1]-8,'#eef1ff',13)});
+lab(x,k>.5?'Vista di lato: distanze circa, in anni luce':'Vista dalla Terra',14,22,'#b8c1e6',14)});
+
+/* Anno luce */
+const Y=new Date().getFullYear();
+const LY=[['Luna','1,3 secondi','La vedi com’era poco più di un secondo fa.'],
+['Sole','8 min 20 s','Se il Sole si spegnesse, ce ne accorgeremmo solo dopo 8 minuti.'],
+['Proxima Centauri','4,2 anni','La stella più vicina dopo il Sole: la sua luce è partita intorno al '+(Y-4)+'.'],
+['Betelgeuse','circa 550 anni','La luce che vedi è partita verso la metà del Quattrocento, prima che Colombo arrivasse in America.'],
+['Centro della Via Lattea','circa 26.000 anni','Quella luce è partita durante l’ultima era glaciale.'],
+['Galassia di Andromeda','2,5 milioni di anni','Quando è partita, sulla Terra vivevano i primi rappresentanti del genere Homo.'],
+['Galassie più lontane di Hubble','oltre 13 miliardi di anni','Quella luce è partita molto prima che esistessero il Sole e la Terra.']];
+$('#lyBtns').innerHTML=LY.map((l,i)=>`<button data-i="${i}">${l[0]}</button>`).join('');
+const setLY=i=>{$$('#lyBtns button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));$('#lyName').textContent='La luce di: '+LY[i][0]+' viaggia per';$('#lyTime').textContent=LY[i][1];$('#lyTxt').textContent=LY[i][2]};
+$('#lyBtns').onclick=e=>{const b=e.target.closest('button');if(b)setLY(+b.dataset.i)};setLY(3);
+
+/* Temperatura e colore */
+const KS=[[2500,[255,80,40]],[3500,[255,120,60]],[4500,[255,165,80]],[5800,[255,214,90]],[7500,[255,244,214]],[10000,[240,244,255]],[15000,[190,210,255]],[30000,[150,180,255]],[40000,[125,160,255]]];
+const k2rgb=K=>{for(let n=1;n<KS.length;n++){if(K<=KS[n][0]){const [k0,c0]=KS[n-1],[k1,c1]=KS[n],f=Math.log(K/k0)/Math.log(k1/k0);return c0.map((v,q)=>Math.round(v+(c1[q]-v)*f))}}return KS[KS.length-1][1]};
+const cls=K=>K>=30000?'O':K>=10000?'B':K>=7500?'A':K>=6000?'F':K>=5200?'G':K>=3700?'K':'M';
+const tMap=v=>2500*Math.pow(40000/2500,v/1000),tInv=K=>1000*Math.log(K/2500)/Math.log(40000/2500);
+const TEX=[['Betelgeuse',3500,'supergigante rossa'],['Sole',5800,'stella gialla'],['Sirio',9900,'stella bianca'],['Rigel',12000,'supergigante bianco-azzurra'],['Alnitak',29000,'stella blu']];
+$('#tEx').innerHTML=TEX.map((s,i)=>`<button data-i="${i}">${s[0]}</button>`).join('');
+const setT=K=>{$('#tR').value=tInv(K);const [r,g,b]=k2rgb(K);
+$('#tVal').textContent=Math.round(K/100)*100+' K';
+$('#tStar').style.background=`radial-gradient(circle at 40% 38%,rgb(${255-(255-r)*.4|0},${255-(255-g)*.4|0},${255-(255-b)*.4|0}) 0%,rgb(${r},${g},${b}) 45%,rgb(${r*.55|0},${g*.55|0},${b*.55|0}) 100%)`;
+$('#tStar').style.boxShadow=`0 0 90px 24px rgba(${r},${g},${b},.45)`;
+const ex=TEX.find(s=>Math.abs(s[1]-K)<60);$('#tTxt').textContent=`Classe spettrale ${cls(K)}`+(ex?` · ${ex[0]}, ${ex[2]}`:'')+` · circa ${Math.round((K-273)/100)*100} °C`};
+$('#tR').oninput=e=>setT(tMap(+e.target.value));$('#tEx').onclick=e=>{const b=e.target.closest('button');if(b)setT(TEX[+b.dataset.i][1])};setT(5800);
+
+/* Vita delle stelle */
+const glow=(c1,c2,sz)=>`<div style="width:${sz}%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,${c1} 0%,${c2} 55%,transparent 72%)"></div>`;
+const LIFE=[
+[['Nebulosa','Una nube di gas e polveri si contrae per gravità.','img/nebulosa.jpg','Nebulosa di Orione · NASA/ESA'],['Protostella','Il gas si scalda al centro: la stella si accende quando parte la fusione.',glow('#fff3c0','#ff8a3a',70)],['Sequenza principale','Per circa 10 miliardi di anni fonde idrogeno in elio. Il Sole è qui.','img/sole.jpg','Il Sole · NASA SDO'],['Gigante rossa','Finito l’idrogeno al centro, si gonfia enormemente e diventa rossa.',glow('#ffd0a0','#d43a1a',95)],['Nana bianca','Espelle gli strati esterni (nebulosa planetaria); resta un nucleo piccolo e caldissimo.','<div style="position:relative;width:80%;aspect-ratio:1;border-radius:50%;border:10px solid #5fd3e655;display:grid;place-items:center"><div style="width:12%;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 20px 6px #cfe3ff"></div></div>']],
+[['Nebulosa','Anche le stelle giganti nascono in nubi di gas e polveri.','img/pilastri.jpg','Pilastri della creazione · NASA/ESA'],['Stella massiccia','Brucia il combustibile in fretta: vive solo pochi milioni di anni.',glow('#ffffff','#7fb0ff',80)],['Supergigante rossa','Si gonfia fino a diventare centinaia di volte più grande del Sole.',glow('#ffc0a0','#c4301a',100)],['Supernova','Il nucleo crolla e la stella esplode: per qualche settimana brilla come un’intera galassia.','img/granchio.jpg','Nebulosa del Granchio, resto di supernova · NASA/ESA'],['Stella di neutroni o buco nero','Resta un nucleo densissimo; se è abbastanza massiccio diventa un buco nero.','img/buconero.jpg','Buco nero di M87 · Event Horizon Telescope']]];
+const setLife=w=>{$$('#lifeSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==w));
+$('#lifeRow').innerHTML=LIFE[w].map((s,i)=>(i?'<span class="ar" aria-hidden="true">→</span>':'')+`<div class="stg" style="animation-delay:${i*120}ms"><div class="im">${s[2].startsWith('img/')?`<img src="${s[2]}" alt="${s[3]}" onerror="this.remove()">`:s[2]}</div><div class="tx"><h3>${s[0]}</h3>${s[1]}${s[3]?`<div class="cr">${s[3]}</div>`:''}</div></div>`).join('')};
+$('#lifeSeg').onclick=e=>{const b=e.target.closest('button');if(b)setLife(+b.dataset.l)};setLife(0);
+
+/* Espansione */
+const GAL=[...Array(26)].map((_,i)=>{const a=i*2.399,r=.12+.88*Math.sqrt((i+.5)/26);return[r*Math.cos(a),r*Math.sin(a)*.8]});
+let gRef=0,gScr=[];
+mk('#cExp',(o,t)=>{const {x,W,H}=o;x.clearRect(0,0,W,H);const ph=(t%7)/7,s=.5+.5*ph,R=Math.min(W,H)*.48,cx=W/2,cy=H/2,rf=GAL[gRef];
+gScr=GAL.map(g=>[cx+(g[0]-rf[0])*s*R,cy+(g[1]-rf[1])*s*R]);
+x.strokeStyle='#5fd3e688';x.lineWidth=1.5;
+GAL.forEach((g,i)=>{if(i===gRef)return;const [X,Y]=gScr[i],dx=X-cx,dy=Y-cy;if(X<-20||X>W+20||Y<-20||Y>H+20)return;
+const L=.18;x.beginPath();x.moveTo(X,Y);x.lineTo(X+dx*L,Y+dy*L);x.stroke();
+const ang=Math.atan2(dy,dx),hx=X+dx*L,hy=Y+dy*L;x.beginPath();x.moveTo(hx,hy);x.lineTo(hx-7*Math.cos(ang-.5),hy-7*Math.sin(ang-.5));x.moveTo(hx,hy);x.lineTo(hx-7*Math.cos(ang+.5),hy-7*Math.sin(ang+.5));x.stroke()});
+x.lineWidth=1;
+GAL.forEach((g,i)=>{const [X,Y]=gScr[i];x.save();x.translate(X,Y);x.rotate(i);x.beginPath();x.ellipse(0,0,i===gRef?11:7,i===gRef?5:3,0,0,7);x.fillStyle=i===gRef?'#ffb43a':'#cfe3ff';x.shadowColor=x.fillStyle;x.shadowBlur=10;x.fill();x.restore()});
+lab(x,'La tua galassia',cx,cy-16,'#ffb43a',14,'center');
+lab(x,'Frecce più lunghe = si allontanano più in fretta',14,H-14,'#b8c1e6',14)});
+$('#cExp').addEventListener('click',e=>{const r=e.target.getBoundingClientRect(),X=e.clientX-r.left,Y=e.clientY-r.top;let bi=gRef,bd=1e9;gScr.forEach(([gx,gy],i)=>{const d=(gx-X)**2+(gy-Y)**2;if(d<bd){bd=d;bi=i}});gRef=bi});
+
+/* Linea del tempo */
+const TL=[
+['Istante zero','Il Big Bang','Tutto ciò che esiste è concentrato in uno stato piccolissimo, densissimo e caldissimo. Inizia l’espansione. Che cosa ci fosse «prima» è una domanda ancora aperta.','radial-gradient(circle,#fff 0%,#fff3c0 12%,#ff9a1f 30%,#5a1060 60%,#000 80%)'],
+['Una frazione di secondo','L’inflazione','In meno di un miliardesimo di miliardesimo di secondo l’Universo si gonfia enormemente. È un’ipotesi accettata dalla maggior parte dei cosmologi.','radial-gradient(circle,#ffd0f0 0%,#a040c0 35%,#200030 70%,#000 90%)'],
+['3 minuti','Nascono i primi nuclei','Si formano i nuclei di idrogeno ed elio: circa ¾ di idrogeno e ¼ di elio.','radial-gradient(circle,#ffe7a0 0%,#ff7a2a 40%,#401000 80%)'],
+['380.000 anni','La prima luce libera','Si formano gli atomi e la luce può viaggiare libera: è la radiazione cosmica di fondo che osserviamo ancora oggi.','repeating-radial-gradient(circle at 30% 40%,#ff9a50 0 6%,#5a8cff 6% 13%,#ffd27a 13% 18%,#3a5ad0 18% 26%)'],
+['circa 200 milioni di anni','Le prime stelle','Il gas si addensa per gravità e si accendono le prime stelle, enormi e blu. Finisce l’«età oscura».',''],
+['circa 1 miliardo di anni','Le galassie','Le stelle si raccolgono in galassie, che a loro volta formano ammassi.','img/udf.jpg'],
+['9,2 miliardi di anni','Nasce il Sistema solare','4,6 miliardi di anni fa, da una nube di gas e polveri, nascono il Sole e i pianeti.','img/sole.jpg'],
+['13,8 miliardi di anni','Oggi','L’Universo continua a espandersi e, dal 1998 sappiamo che l’espansione accelera.','img/terra.jpg']];
+$('#tl').innerHTML=TL.map((s,i)=>`<button data-i="${i}">${s[1]}</button>`).join('');
+const setTL=i=>{const s=TL[i];$$('#tl button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+$('#tlT').textContent=s[0];$('#tlH').textContent=s[1];$('#tlP').textContent=s[2];
+const im=$('#tlImg'),dr=$('#tlDraw');
+if(s[3].startsWith('img/')){im.src=s[3];im.alt=s[1];im.hidden=false;dr.style.background='none';$('#tlCap').textContent='Foto: NASA / ESA'}
+else{im.hidden=true;dr.style.background=s[3]||'#05060f';dr.innerHTML=s[3]?'':[...Array(14)].map((_,j)=>`<span style="position:absolute;left:${(j*37)%92+3}%;top:${(j*53)%84+6}%;width:${6+(j%3)*4}px;height:${6+(j%3)*4}px;border-radius:50%;background:#9fc4ff;box-shadow:0 0 14px 4px #6a9cff"></span>`).join('');$('#tlCap').textContent='Disegno illustrativo, non una foto'}};
+$('#tl').onclick=e=>{const b=e.target.closest('button');if(b)setTL(+b.dataset.i)};setTL(0);
+
+/* Redshift */
+let zv=0;
+const wl2rgb=l=>{let r=0,g=0,b=0;if(l<440){r=-(l-440)/60;b=1}else if(l<490){g=(l-440)/50;b=1}else if(l<510){g=1;b=-(l-510)/20}else if(l<580){r=(l-510)/70;g=1}else if(l<645){r=1;g=-(l-645)/65}else r=1;
+const f=l<420?.3+.7*(l-380)/40:l>700?.3+.7*(750-l)/50:1;return`rgb(${255*r*f|0},${255*g*f|0},${255*b*f|0})`};
+mk('#cRed',o=>{const {x,W,H}=o;x.clearRect(0,0,W,H);const pad=10,bw=W-pad*2,bh=(H-70)/2,L0=380,L1=750,X=l=>pad+(l-L0)/(L1-L0)*bw;
+[[0,'Luce in laboratorio'],[1,'Luce della galassia']].forEach(([row,name])=>{const y=24+row*(bh+30);
+for(let l=L0;l<=L1;l+=2){x.fillStyle=wl2rgb(l);x.fillRect(X(l),y,bw/(L1-L0)*2+1,bh)}
+[410.2,434,486.1,656.3].forEach(l=>{const lz=row?l*(1+zv):l;if(lz<=L1){x.fillStyle='#000';x.fillRect(X(lz)-2,y,4,bh)}});
+lab(x,name,pad,y-6,'#b8c1e6',13)});
+lab(x,'viola',pad,H-6,'#b8c1e6',12);lab(x,'rosso',W-pad,H-6,'#b8c1e6',12,'right')});
+const setZ=v=>{zv=v/100*.12;$('#zV').textContent=Math.round(zv*300000).toLocaleString('it-IT')+' km/s';const o=anims['#cRed'];o.draw(o,0,true)};
+$('#zR').oninput=e=>setZ(+e.target.value);setZ(0);
+
+/* Destino dell'Universo */
+let endF=0;
+const END=[['Big Freeze (grande gelo)','L’espansione continua per sempre e accelera. Le galassie si allontanano sempre di più, le stelle si spengono una dopo l’altra: alla fine un Universo freddo e buio. Con le misure attuali è lo scenario più probabile.'],
+['Big Crunch (grande schianto)','Se la gravità vincesse, l’espansione rallenterebbe, si fermerebbe e l’Universo tornerebbe a contrarsi, fino a un «Big Bang al contrario». Fino agli anni ’90 sembrava possibile; poi, nel 1998, si è scoperto che l’espansione accelera.'],
+['Big Rip (grande strappo)','Se l’energia oscura diventasse sempre più forte, alla fine strapperebbe tutto: galassie, stelle, pianeti e perfino gli atomi. È lo scenario più estremo.']];
+const aPast=t=>Math.pow((t+13.8)/13.8,2/3);
+const aF=[t=>Math.exp(.045*t),t=>Math.max(0,(1+t/12)*(1-Math.pow(t/34,2))),t=>Math.pow(Math.max(.02,1-t/32),-1.2)];
+$('#endSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;endF=+b.dataset.f;$$('#endSeg button').forEach(z=>z.setAttribute('aria-pressed',z===b));setEnd()};
+const setEnd=()=>{$('#endTxt').innerHTML=`<h3>${END[endF][0]}</h3><p style="margin:0">${END[endF][1]}</p>`;const o=anims['#cEnd'];o.draw(o,0,true)};
+mk('#cEnd',o=>{const {x,W,H}=o;x.clearRect(0,0,W,H);const t0=-13.8,t1=40,m={l:40,r:16,t:20,b:44},X=t=>m.l+(t-t0)/(t1-t0)*(W-m.l-m.r),Yv=a=>H-m.b-a/4.2*(H-m.t-m.b);
+x.strokeStyle='#ffffff44';x.beginPath();x.moveTo(m.l,m.t);x.lineTo(m.l,H-m.b);x.lineTo(W-m.r,H-m.b);x.stroke();
+x.setLineDash([4,5]);x.beginPath();x.moveTo(X(0),m.t);x.lineTo(X(0),H-m.b);x.stroke();x.setLineDash([]);
+lab(x,'Big Bang',X(t0),H-m.b+20,'#b8c1e6',13);lab(x,'oggi',X(0),H-m.b+20,'#ffb43a',13,'center');lab(x,'tempo →',W-m.r,H-m.b+20,'#b8c1e6',13,'right');
+x.save();x.translate(14,H/2);x.rotate(-Math.PI/2);lab(x,'dimensioni dell’Universo',0,0,'#b8c1e6',13,'center');x.restore();
+x.strokeStyle='#eef1ff';x.lineWidth=3;x.beginPath();for(let t=t0;t<=0;t+=.2){const y=Yv(aPast(t));t===t0?x.moveTo(X(t),y):x.lineTo(X(t),y)}x.stroke();
+const cols=['#5fd3e6','#ff8a5a','#d98cff'];
+[0,1,2].forEach(f=>{if(f===endF)return;draw1(f,.25)});draw1(endF,1);
+function draw1(f,al){x.globalAlpha=al;x.strokeStyle=cols[f];x.lineWidth=f===endF?4:2;x.beginPath();let st=false;for(let t=0;t<=t1;t+=.2){const a=aF[f](t);if(f===1&&t>34)break;if(a>4.2)break;const y=Yv(a);st?x.lineTo(X(t),y):(x.moveTo(X(t),y),st=true)}x.stroke();x.globalAlpha=1;x.lineWidth=1}
+lab(x,'Andamento qualitativo, non in scala',W-m.r,m.t+4,'#b8c1e6',12,'right')});
+setEnd();
+
+/* Teorie alternative */
+const TH=[
+['Il Big Bang (modello standard)','st-ok','Teoria accettata','Dal 1927 (Lemaître) a oggi',
+'L’Universo è nato da uno stato caldissimo e densissimo circa 13,8 miliardi di anni fa e da allora si espande. È il punto di riferimento con cui confrontare tutte le altre idee.',
+'Ha fatto previsioni poi confermate: l’allontanamento delle galassie, la radiazione cosmica di fondo, le quantità di idrogeno ed elio. Restano domande aperte: che cosa sono materia oscura ed energia oscura, e che cosa è successo nel primissimo istante.'],
+['Lo stato stazionario','st-ko','Scartata dalle osservazioni','Fred Hoyle, Hermann Bondi e Thomas Gold, 1948',
+'L’Universo non ha avuto un inizio e non avrà una fine: è sempre stato uguale. Si espande, ma nello spazio che si libera nasce di continuo nuova materia, in quantità così piccola da essere impossibile da notare. Fu proprio Hoyle, per prendere in giro la teoria rivale, a inventare il nome «Big Bang».',
+'Per vent’anni gli astronomi si divisero tra le due teorie. Poi due osservazioni la fecero cadere: le galassie lontane (cioè antiche) sono diverse da quelle vicine, quindi l’Universo è cambiato nel tempo; e nel 1964 fu scoperta la radiazione cosmica di fondo, che lo stato stazionario non sapeva spiegare.'],
+['L’inflazione e il multiverso','st-mid','Inflazione: accettata · Multiverso: ipotesi','Alan Guth, 1980; poi Andrej Linde e altri',
+'Secondo l’inflazione, nel primissimo istante l’Universo si è gonfiato in modo velocissimo, come un palloncino che diventa grande come una galassia in un batter d’occhio. Questo spiega perché l’Universo ci appare così uniforme in tutte le direzioni. In alcune versioni l’inflazione non si ferma mai dappertutto: continuano a formarsi nuove «bolle», ognuna un universo separato. L’insieme di tutte le bolle sarebbe il multiverso.',
+'L’inflazione è oggi parte del modello standard: alcune sue previsioni sono confermate dalla radiazione di fondo. Il multiverso invece è molto discusso: gli altri universi non potrebbero mai mandarci segnali, quindi per ora non si sa come verificarlo.'],
+['L’Universo ciclico (Big Bounce)','st-mid','Studiata, ma minoritaria','Abhay Ashtekar (2006), Roger Penrose (2010) e altri',
+'Il Big Bang non sarebbe l’inizio di tutto, ma un «rimbalzo»: un universo precedente si è contratto fino a un Big Crunch e poi è rimbalzato, ricominciando a espandersi. Potrebbe succedere all’infinito. Roger Penrose, premio Nobel per la fisica nel 2020 per i suoi studi sui buchi neri, propone una versione in cui ogni universo, alla fine della sua lunghissima vita, diventa il Big Bang del successivo.',
+'Chi studia queste idee cerca tracce del «universo precedente», per esempio segni particolari nella radiazione di fondo. Penrose dice di averne visti, ma la maggior parte dei cosmologi non è convinta: finora non ci sono prove accettate.'],
+['L’ipotesi della simulazione','st-ph','Filosofia, non teoria scientifica','Nick Bostrom, filosofo, 2003',
+'Bostrom propone un ragionamento. Se un giorno una civiltà avrà computer così potenti da simulare menti coscienti, potrebbe creare moltissime simulazioni. Allora le menti simulate sarebbero molte più di quelle «vere», e le probabilità di essere tra quelle simulate sarebbero alte. Secondo Bostrom almeno una di queste tre cose è vera: le civiltà si estinguono prima di arrivarci; oppure non vogliono farlo; oppure quasi certamente viviamo in una simulazione.',
+'È un ragionamento interessante, ma per ora non fa previsioni che si possano controllare con un esperimento. Lo stesso Bostrom ha detto che servirebbero esperimenti per renderla una vera affermazione scientifica. Fisici come Sabine Hossenfelder e George Ellis la criticano duramente.']];
+$('#thTabs').innerHTML=TH.map((t,i)=>`<button data-i="${i}">${t[0]}</button>`).join('');
+const setTH=i=>{const t=TH[i];$$('#thTabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+$('#thPanel').innerHTML=`<p style="margin:0 0 .4em"><span class="stat ${t[1]}">${t[2]}</span></p><h3>${t[0]}</h3><p class="soft" style="margin-top:-.3em">${t[3]}</p><p><b>L’idea.</b> ${t[4]}</p><div class="q"><b>Si può verificare?</b> ${t[5]}</div>`};
+$('#thTabs').onclick=e=>{const b=e.target.closest('button');if(b)setTH(+b.dataset.i)};setTH(1);
+
 /* Loop: anima solo la slide visibile */
-const live={7:'#cGeo',11:'#cArea',13:'#cRace'};
+const ANIM=['#cGeo','#cArea','#cRace','#cComet','#cOrion','#cExp'];
 let last=performance.now(),T0=0;
 const loop=n=>{const dt=Math.min(.1,(n-last)/1000);last=n;T0+=dt;
-const id=live[Math.round(deck.scrollLeft/deck.clientWidth)];
-if(id){if(id==='#cRace'&&run)yrs+=dt*spd;const o=anims[id];if(o.W)o.draw(o,T0)}
+const sl=slides[Math.round(deck.scrollLeft/deck.clientWidth)];
+if(sl)ANIM.forEach(id=>{const o=anims[id];if(!o||!sl.contains(o.c))return;if(id==='#cRace'&&run)yrs+=dt*spd;if(o.W)o.draw(o,T0)});
 requestAnimationFrame(loop)};
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)requestAnimationFrame(loop);
 else Object.values(anims).forEach(o=>o.draw(o,1.3,true));
@@ -626,7 +1118,17 @@ const CH=[
 ['Quale pianeta ruota «sdraiato»?','Urano'],
 ['Chi spiegò perché valgono le leggi di Keplero?','Isaac Newton, con la gravitazione universale'],
 ['Quanto impiega la luce del Sole ad arrivare sulla Terra?','Circa 8 minuti e 20 secondi'],
-['Che cosa disse di nuovo Galileo sui satelliti di Giove?','Che girano attorno a Giove: non tutto gira attorno alla Terra']];
+['Che cosa disse di nuovo Galileo sui satelliti di Giove?','Che girano attorno a Giove: non tutto gira attorno alla Terra'],
+['Perché la coda di una cometa punta lontano dal Sole?','Perché la spinge il vento solare'],
+['Come si chiama un meteoroide che arriva fino al suolo?','Meteorite'],
+['Che cos’è un anno luce: un tempo o una distanza?','Una distanza: circa 9.460 miliardi di km'],
+['Di che colore sono le stelle più calde?','Blu (e bianche)'],
+['Che cosa diventerà il Sole alla fine della sua vita?','Una nana bianca, dopo essere stato una gigante rossa'],
+['Come si chiama la nostra galassia e che forma ha?','Via Lattea, spirale barrata'],
+['Quanti anni ha l’Universo?','Circa 13,8 miliardi di anni'],
+['Citate una prova del Big Bang','Galassie che si allontanano, radiazione cosmica di fondo, quantità di idrogeno ed elio'],
+['Che differenza c’è tra Big Crunch e Big Freeze?','Nel Crunch l’Universo si richiude, nel Freeze si espande per sempre e si raffredda'],
+['Perché l’ipotesi della simulazione non è una teoria scientifica?','Perché per ora non fa previsioni che si possano verificare']];
 let ci=0,pts={A:0,B:0};
 const chR=()=>{$('#chN').textContent=`Domanda ${ci+1} di ${CH.length}`;$('#chQ').textContent=CH[ci][0];$('#chA').textContent='';$('#sA').textContent=pts.A;$('#sB').textContent=pts.B};
 $('#chR').onclick=()=>{$('#chA').textContent=CH[ci][1]};
